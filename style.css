@@ -1,0 +1,223 @@
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+nav{
+    background-color: royalblue;
+    color: white;
+    padding: 10px;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+.logo h1{
+    font-size: 50px;
+    padding-left: 50px;
+}
+
+.links{
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.links a{
+    font-size: 30px;
+    text-decoration: none;
+    color: white;
+    display: block;
+}
+
+.first{
+    background-image: url("https://media.istockphoto.com/id/166446682/photo/stormy-sea.jpg?s=612x612&w=0&k=20&c=cfQziQiyUOVh6mr3fKYA2nslfuNQ_JRLR0pJJtvvPEA=");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1300px;
+    color: white;
+    position: relative;
+}
+
+.first .sub_first{
+    text-align: center;
+    padding-top: 400px;
+}
+
+.sub_first h1{
+    font-size: 130px;
+}
+
+.sub_first p{
+    font-size: 70px;
+}
+
+.sub_first button{
+    padding: 20px;
+    background-color: orange;
+    width: 300px;
+    font-size: 40px;
+    border: none;
+    border-radius: 15px;
+    color: white;
+}
+
+.first .off{
+    position: absolute;
+    top: 90px;
+    right: 90px;
+    background-color: red;
+    padding: 20px;
+    font-size: 30px;
+    border-radius: 20px;
+}
+
+.second h1{
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 50px;
+    font-size: 50px;
+    margin: -3px
+}
+
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(3, 2fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card{
+    margin-top:100px;
+    background: white;
+    width: 700px;
+    height: 700px;
+    border-radius: 18px;
+    overflow: hidden;
+    position: relative;
+    left: -500px;
+    margin-left: 50px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content{
+    padding: 20px;
+}
+
+.card-content h3{
+    font-size: 40px;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+.card-content p{
+    font-size: 25px;
+    line-height: 1.5;
+    color: #555;
+}
+
+.badge{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #2ca01c;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.footer{
+    margin-top: 100px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+.footer h1{
+    font-size: 50px;
+}
+
+.footer h2{
+    font-size: 40px;
+}
+
+.footer p{
+    font-size: 30px;
+    color: grey;
+}
+
+.fa-whatsapp{
+    background-color: #2ca01c;
+    font-size: 70px;
+    padding: 20px 15px;
+    border-radius: 100%;
+    position: fixed;
+    top: 1100px;
+    right: 50px;
+    box-shadow: 0 20px 30px black;
+}
+
+.fa-phone{
+    background-color: royalblue;
+    font-size: 70px;
+    padding: 20px 15px;
+    border-radius: 100%;
+    position: fixed;
+    top: 1230px;
+    right: 50px;
+    box-shadow: 0 20px 30px black;
+}
+
+.packages{
+    position: relative;
+}
+
+.sub_packages{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    min-width: 300px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
+
+.sub_packages a{
+    color: black;
+    padding: 15px 20px;
+    display: block;
+    font-size: 24px;
+}
+
+.sub_packages a:hover{
+    background-color: #f1f1f1;
+}
+
+.packages:hover .sub_packages{
+    display: block;
+}
